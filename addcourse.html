@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduNest</title>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+    rel="stylesheet"
+    />
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <!-- navbar start -->
+    <nav class="nav" id="mynav">
+        <div class="logo">
+            <a class=""href="#">EduNest</a>
+        </div>
+        <div class="menu">
+            <a href="home.html" class="">Home</a>
+            <a href="mycourses.html">My Courses</a>
+            <a href="addcourse.html">Add Course</a>
+            <a href="contactus.html">Contact Us</a>
+        </div>
+        
+    </nav>
+    <!-- navbar end -->
+
+    <!-- add course satrt -->
+        <main class="addcourse">
+            <div class="title">
+                <h1>Add New Course</h1>
+            </div>
+            <div>
+                <form class="forms">
+                    <div class="form">
+                        <label for="cname">Course Name</label><br>
+                        <input type="text" id="cname" name="cname" placeholder="Enter course name" required>
+                    </div>
+
+                    <div class="form">
+                        <label for="instr">Instructor</label> <br>
+                        <input type="text"  id="instr" name="instr" placeholder="Enter instructor name" required>
+                    </div>
+
+        
+                    <div class="form">
+                        <label for="hours">Credit Hours</label> <br>
+                        <input type="number" id="hours" name="hours" min="1" max="6" placeholder="3" required>
+                    </div>
+
+    
+                    <div class="form">
+                        <label for="notes">Notes</label> <br>
+                        <textarea rows="4" id="notes" name="notes" placeholder="Write any notes..."></textarea>
+                    </div>
+
+                    <button type="submit"><a href="mycourses.html">Add a New Course</a></button>
+                </form>
+            </div>
+        </main>
+    <!-- add course end -->
+
+            <footer>
+            <div class="top">
+                <div class="left">
+                    <div class="logo">
+                        <a class=""href="#">EduNest</a>
+                        <p>Organize your courses. Stay on track.</p>
+                    </div>
+                    
+                    <div class="social">
+                            <a href=""><i class="ri-linkedin-fill"></i></a>
+                            <a href=""><i class="ri-github-fill"></i></a>
+                            <a href=""><i class="ri-instagram-line"></i></a>
+                    </div>
+                </div>
+
+                <div class="right">
+                    <div class="meenu">
+                        <h4>Menu</h4>
+                        <div class="menu">
+                            <a href="home.html">Home</a>
+                            <a href="mycourses.html">My Courses</a>
+                            <a href="addcourse.html">Add Course</a>
+                            <a href="contactus.html">Contact Us</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <form>
+                            <div class="form">
+                                <label for="fname">Newsletter</label><br>
+                                <input type="email" id="fname" name="fname" placeholder="Enter email address" required>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="bottom">
+                <p>© 2026 EduNest | All Rights Reserved</p>
+            </div>
+        </footer>
+</body>
+</html>
